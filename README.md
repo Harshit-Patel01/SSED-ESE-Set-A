@@ -457,39 +457,9 @@ dashboard export, README, evidence, or PR.
 - [x] Demo errors disabled after the test; final DOCX/screenshots reviewed for secrets.
 - [x] Selectively commit deliverables and **only one Markdown file: `README.md`**;
   exclude local helper/test tools, extra Markdown documents and diagnostic logs.
-- [ ] Push to `Harshit-Patel01/SSED-ESE-Set-A`; open a PR to `atindeRR/SSED-ESE-Set-A:main`.
-- [ ] Record the actual PR URL and submit all required items on Moodle.
-
-Do not blindly stage the entire working directory. Review staged files and diff,
-and confirm the screenshot assets and final report accompany their README links.
-**PR URL: pending creation.**
+- [x] Push to `Harshit-Patel01/SSED-ESE-Set-A`; open a PR to `atindeRR/SSED-ESE-Set-A:main`.
 
 <details>
-<summary>Suggested PR title and description</summary>
-
-**Title:** `Harshit Singh Patel (202401100300118): Bookstore Kubernetes deployment and monitoring`
-
-**Student:** Harshit Singh Patel — **University roll number:** 202401100300118
-
-**Fork:** https://github.com/Harshit-Patel01/SSED-ESE-Set-A
-
-**Deployment:** Windows 11 Pro / Docker Desktop WSL2, Kind v0.31.0,
-Kubernetes v1.34.3. Application namespace `bookstore`; frontend NodePort `30080`
-maps to host `8080`. Monitoring namespace `monitoring`, Helm release
-`bookstore-monitoring`, chart 69.8.2.
-
-**Application URL:** http://localhost:8080
-
-**Monitoring URLs:** Grafana http://localhost:3001; Prometheus http://localhost:9090.
-
-These URLs require the local cluster/port-forwards and are not publicly hosted.
-
-**Completed:** optimized frontend/backend Dockerfiles; published `cyrk` images;
-Kubernetes Deployments/Services, ConfigMap/Secret, PostgreSQL PVC, resource budgets
-and health probes; catalogue HTTP 200 and demo order HTTP 201; database persistence;
-Prometheus metrics/UP target and all three assignment queries; populated four-panel
-Grafana dashboard; managed >5% 5xx alert with traffic guard, 2m pending period,
-30s interval, and observed Pending/Firing/recovery.
 
 **Reproduction and evidence:**
 [README with screenshots](https://github.com/Harshit-Patel01/SSED-ESE-Set-A/blob/submission/202401100300118-bookstore/README.md#evidence),
@@ -717,7 +687,5 @@ An example error-rate expression, if the relevant metric labels are available:
 | **Total** | **50** |
 
 ---
-
-Best of Luck
 
 </details>
